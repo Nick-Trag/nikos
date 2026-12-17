@@ -38,6 +38,7 @@ import { cyprus } from "./countries/cyprus";
 import { singapore } from "./countries/singapore";
 import { japan } from "./countries/japan";
 import { sanMarino } from "./countries/san-marino";
+import { moldova } from "./countries/moldova";
 
 export const countries: Feature[] = [
   greece,
@@ -75,7 +76,8 @@ export const countries: Feature[] = [
   cyprus,
   singapore,
   japan,
-  sanMarino
+  sanMarino,
+  moldova
 ];
 
 export const flags: string[] = [
@@ -114,7 +116,8 @@ export const flags: string[] = [
   'cy.svg',
   'sg.svg',
   'jp.svg',
-  'sm.svg'
+  'sm.svg',
+  'md.svg'
 ];
 
 export const countryNames: string[] = [
@@ -153,5 +156,6 @@ export const countryNames: string[] = [
   'Cyprus',
   'Singapore',
   'Japan',
-  'San Marino'
+  'San Marino',
+  'Moldova'
 ];
